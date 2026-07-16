@@ -1,5 +1,7 @@
 #include <iostream>
 
+//Nicholas Wang's announcement of entering the field of programing hhhh.
+
 int main(){
     
     std::cout << "Hello world!" << '\n';

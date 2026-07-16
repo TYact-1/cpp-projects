@@ -2,12 +2,16 @@
 #include <string>
 #include <cmath>
 
+//project
+//this is a programing aiming to calculate someone's BMI and giving their health category by entering their height and weight.
+
 int main () {
 
     std::string name;
     double height;
     double weight;
-    
+    double BMI;
+
     std::cout<<"Hello, welcome to Nicholas' BMI calculator, may I start this by asking your name please?";
     std::getline(std::cin>>std::ws, name);
 
@@ -21,18 +25,18 @@ int main () {
     double BMI = weight/pow(height,2);
     std::cout<<name<<" your BMI is: "<<BMI<<'\n';
   
-    if (BMI<18.5)
+    if (BMI<18.5){
         std::cout<<"Underweight.";
-    
-    else if (BMI<25)
+    }
+    else if (BMI<25){
         std::cout<<"Normal Weight.";
-    
-    else if (BMI<30)
+    }
+    else if (BMI<30){
         std::cout<<"Overweight.";
-    
-    else 
+    }
+    else {
         std::cout<<"Obese";
-
+    }
     return 0;
 
     }   

@@ -1,6 +1,10 @@
 #include <iostream>
 #include <cmath>
 
+//practice 
+//math functions and variables
+//a program that can calculate the hypotenuse of a right triangle after knowing the length of the two legs.
+
 int main(){
 
     double a;
