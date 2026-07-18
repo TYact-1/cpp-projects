@@ -34,6 +34,8 @@ int main(){
 
         case '/': result = num1 / num2;
         break;
+
+        default: std::cout<<"This is not a valid symbol.";
     }
 
     std::cout<<"result: "<<result;
