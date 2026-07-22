@@ -9,6 +9,7 @@ int main(){
     int weekday;
 
     std::cout<<"As you enter the weekday number in arabic numberals, this program will translate it into English words.";
+    std::cout<<"Your number is: ";
 
     std::cin>>weekday;
     switch(weekday){
