@@ -22,7 +22,7 @@ int main () {
     std::cin>>weight;
 
     std::cout<<"Thank you, your weight is: "<<weight<<"."<<'\n';
-    double BMI = weight/pow(height,2);
+    BMI = weight/pow(height,2);
     std::cout<<name<<" your BMI is: "<<BMI<<'\n';
   
     if (BMI<18.5){

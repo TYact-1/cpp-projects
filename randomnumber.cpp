@@ -26,11 +26,10 @@ int main(){
         int num = (rand() %range) + 1;
         std::cout<<"\nYou rowed: "<<num<<'\n'<<'\n';
 
-        std::cout<<"Enter: \n";
         std::cout<<"1. Exit\n";
         std::cout<<"2. Row again\n";
         std::cout<<"3. Change range\n";
-        std::cout<<"Your choice: ";
+        std::cout<<"Enter: ";
         std::cin>>choice;
 
         while(choice != 1 && choice != 2 && choice != 3){
