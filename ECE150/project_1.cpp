@@ -174,7 +174,7 @@ int main(){
         grade = exam_points;}
     else if (exam_points >= 60){
         grade = (2/3)*exam_points + (1/3)*project_points;}
-    else {grade = (1 - (1/57)*(exam_points - 40))*exam_points + (1/57)*(exam_points - 40)*project_points;}
+    else {grade = (1 - (1/60)*(exam_points - 40))*exam_points + (1/60)*(exam_points - 40)*project_points;}
 
     grade = std::round(grade + 1e-12);
     std::cout << "Your Final Grade is: "<< grade;
