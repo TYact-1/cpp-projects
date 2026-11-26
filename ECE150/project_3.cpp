@@ -83,43 +83,49 @@ void deallocate(double *&ptr, bool is_array, std::size_t capacity = 0) {
 
 
 
+
 int main() {
-    double *result{ geometric( 2.0, 3.0, 5 ) };
+    // Function 1: geometric
+    double *result1{ geometric( 2.0, 3.0, 5 ) };
 
     for ( std::size_t i{ 0 }; i < 5; ++i ) {
-        std::cout << result[i] << " ";
+        std::cout << result1[i] << " ";
     }
 
     std::cout << std::endl;
 
-    delete[] result;
-    result = nullptr;
-    std::cout<<"end of first func."<<std::endl;
+    delete[] result1;
+    result1 = nullptr;
+
+    std::cout << "end of first func." << std::endl;
 
 
+    // Function 2: cross_correlation
     double array0[]{ 1, 2, 3 };
     double array1[]{ 4, 5 };
 
     std::size_t cap0{ 3 };
     std::size_t cap1{ 2 };
 
-    double *result{
+    double *result2{
         cross_correlation( array0, cap0, array1, cap1 )
     };
 
     std::size_t capacity{ cap0 + cap1 - 1 };
 
     for ( std::size_t i{ 0 }; i < capacity; ++i ) {
-        std::cout << result[i] << " ";
+        std::cout << result2[i] << " ";
     }
 
     std::cout << std::endl;
 
-    delete[] result;
-    result = nullptr;
-    std::cout<<"end of second func."<<std::endl;
+    delete[] result2;
+    result2 = nullptr;
+
+    std::cout << "end of second func." << std::endl;
 
 
+    // Function 3: shift_duplicates
     int data[10]{ 5, 4, 2, 2, 2, 4, 5, 1, 4, 3 };
 
     std::size_t uniqueCount{
@@ -132,9 +138,11 @@ int main() {
         std::cout << data[i] << " ";
     }
 
-    std::cout <<"end of third func."<< std::endl;
+    std::cout << std::endl;
+    std::cout << "end of third func." << std::endl;
 
 
+    // Function 4: deallocate
     double *arr{ new double[3]{ 1.0, 2.0, 3.0 } };
 
     deallocate( arr, true, 3 );
@@ -151,7 +159,7 @@ int main() {
         std::cout << "Single double deallocated successfully" << std::endl;
     }
 
-    std::cout<<"end of forth func."<<std::endl;
+    std::cout << "end of fourth func." << std::endl;
 
     return 0;
 }
